@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0178/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大雲輪請雨經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0991.xml
+    old_id: T19n0991
+hash: sha256:a28fe67fb8f207b9b32ff487cf30bd3714a5c8cb56368cce88f67a68d49408de

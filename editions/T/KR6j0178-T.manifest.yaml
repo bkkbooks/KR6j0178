@@ -1,0 +1,50 @@
+canonical_identifier: bkk:krp/KR6j0178/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0178/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大雲輪請雨經
+  identifiers:
+    krp: KR6j0178
+    cbeta: T19n0991
+    cbeta_old_id: T19n0991
+    authorityid: CA0000705
+    json_key: T0991
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0991.xml
+    old_id: T19n0991
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0178_000-T.yaml, hash: 'sha256:a28fe67fb8f207b9b32ff487cf30bd3714a5c8cb56368cce88f67a68d49408de'}
+  - {seq: 1, filename: KR6j0178_001-T.yaml, hash: 'sha256:3d7a70b3786e07a4343a708c0a4d2b107893880edb908810d1ac20306d6dd9c6'}
+  - {seq: 2, filename: KR6j0178_002-T.yaml, hash: 'sha256:ed732f9e0b5da81a158580af4e26c0c813a5a7a2cf03e91027822f4cebf94d93'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0178_000-T.markers.yaml, hash: 'sha256:611a9cc89d5a558955958f25882b79ca5ef326f95a31f2799c9eacb9aeb72392'}
+  - {seq: 1, role: markers, filename: assets/KR6j0178_001-T.markers.yaml, hash: 'sha256:7088f9b6116db016eeca5e18fed96c5f9f33e30fb2d8938eaf3c953bd4135c58'}
+  - {seq: 2, role: markers, filename: assets/KR6j0178_002-T.markers.yaml, hash: 'sha256:fbf153e310dcb71045d92dd014c7cd53bcdcbf92ff34e838d700e2eadbe33baa'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0178_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4790
+  label: 大雲輪請雨經卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0178_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 4431
+  label: 大雲輪請雨經卷下
+  type: juan
+  level: 1
+hash: sha256:0f0c4460ef912c8cfa6cee32e00bc8fab28c5c9f0b577971ec699c5e080861ac
